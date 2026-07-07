@@ -18,4 +18,4 @@ features = np.array([[sepal_length,sepal_width,petal_length,petal_width]])
 if st.button("predict"):
     prediction = model.predict(features)
     class_names = ['Setosa','Versicolor','Verginica']
-    st.sucess(f"The Predicted Iris species is :{class_names[prediction[0]]}")
+    st.success(f"The Predicted Iris species is :{class_names[prediction[0]]}")
